@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Leo y Escribo · +187 actividades de lectoescritura para imprimir</title>
+<title>Leo y Escribo · Aprender a leer y escribir, paso a paso</title>
 <meta name="description" content="Cuadernillo de lectoescritura para preescolar y 1º de primaria: trazos, vocales, abecedario, sílabas, palabras, frases y comprensión lectora. PDF para imprimir + 5 bonos.">
 <meta property="og:title" content="Leo y Escribo · +187 actividades para aprender a leer y escribir jugando">
 <meta property="og:description" content="PDF para imprimir en casa o en el salón. Descarga inmediata + 5 bonos.">
@@ -13,297 +13,100 @@
 <!-- Meta Pixel: preencher PIXEL_ID -->
 <script>
 var PIXEL_ID = "2265795484315815";
-if (/^\d+$/.test(PIXEL_ID)) {
+var IS_PREVIEW = location.pathname.endsWith("preview-v2.html");
+if (!IS_PREVIEW && /^\d+$/.test(PIXEL_ID)) {
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', PIXEL_ID); fbq('track', 'PageView');
 }
 </script>
 <style>
-:root{--b:#3A86FF;--r:#EF476F;--g:#06A77D;--y:#FFC93C;--o:#FF8A3D;--p:#8B5CF6;--ink:#1f2a37;--mut:#5b6775;--bg:#FFF9EE}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:17px;line-height:1.5;padding-bottom:84px}
-h1,h2,h3,.f{font-family:Fredoka,Nunito,sans-serif;line-height:1.12}
-img{max-width:100%;display:block}
-.w{max-width:1040px;margin:0 auto;padding:0 18px}
-.top{background:var(--ink);color:#fff;text-align:center;font-weight:800;font-size:14px;padding:8px 10px;letter-spacing:.2px}
-.top b{color:var(--y)}
-/* HERO */
-.hero{background:radial-gradient(1200px 500px at 50% -10%,#FFE7A3 0%,transparent 70%),linear-gradient(180deg,#FFF3D1,#FFF9EE);padding:26px 0 40px;overflow:hidden}
-.hero .w{display:grid;gap:26px;align-items:center}
-@media(min-width:900px){.hero .w{grid-template-columns:1.05fr 1fr}}
-.kick{display:inline-block;background:#fff;border:2px solid var(--ink);border-radius:99px;padding:5px 14px;font-weight:800;font-size:14px}
-.hero h1{font-size:clamp(34px,7.4vw,58px);margin:14px 0 12px;font-weight:700}
-.hero h1 .n{color:var(--r);font-size:1.18em}
-.hero h1 .u{background:linear-gradient(transparent 62%,var(--y) 62%)}
-.hero p.sub{font-size:19px;color:var(--mut);max-width:560px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
-.chips span{background:#fff;border-radius:12px;padding:6px 11px;font-weight:700;font-size:14px;box-shadow:0 2px 0 rgba(0,0,0,.08)}
-.stack{position:relative;height:430px;max-width:470px;margin:0 auto;width:100%}
-.stack img{position:absolute;width:62%;border-radius:10px;box-shadow:0 18px 40px rgba(31,42,55,.25);background:#fff}
-.stack .a{left:0;top:40px;transform:rotate(-9deg)}
-.stack .b{right:0;top:30px;transform:rotate(8deg)}
-.stack .c{left:19%;top:0;width:64%;z-index:2}
-.sticker{position:absolute;z-index:3;right:-4px;bottom:22px;width:132px;height:132px;border-radius:50%;background:var(--r);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:Fredoka;font-weight:700;transform:rotate(-12deg);box-shadow:0 8px 0 #b92f52;border:4px solid #fff}
-.sticker b{font-size:40px;line-height:1}.sticker small{font-size:15px;line-height:1.1}
-/* CTA */
-.cta{display:block;text-wrap:balance;text-align:center;background:linear-gradient(180deg,#22C55E,#16A34A);color:#fff;text-decoration:none;font-family:Fredoka;font-weight:700;font-size:23px;padding:18px 20px;border-radius:16px;box-shadow:0 7px 0 #0f7a36,0 14px 28px rgba(22,163,74,.35);transition:transform .08s;max-width:520px;animation:pulse 2.2s infinite}
-.cta:active{transform:translateY(4px);box-shadow:0 3px 0 #0f7a36}
-.cta small{display:block;font-family:Nunito;font-weight:700;font-size:14px;opacity:.95;margin-top:2px}
-@media(max-width:420px){.cta{font-size:20px}}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
-.price{display:flex;align-items:baseline;gap:10px;margin:18px 0 12px;flex-wrap:wrap}
-.price .v{font-family:Fredoka;font-weight:700;font-size:46px;color:var(--g)}
-.price .t{font-weight:800;color:var(--mut)}
-.trust{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px;font-size:14px;font-weight:700;color:var(--mut)}
-/* SECTIONS */
-section{padding:56px 0}
-.h2{font-size:clamp(28px,5.6vw,42px);text-align:center;margin-bottom:10px}
-.lead{text-align:center;color:var(--mut);font-size:18px;max-width:680px;margin:0 auto 30px}
-.hl{color:var(--r)}
-.dark{background:var(--ink);color:#fff}.dark .lead{color:#cbd5e1}
-.white{background:#fff}
-/* steps */
-.stages{display:grid;gap:14px}
-@media(min-width:760px){.stages{grid-template-columns:repeat(2,1fr)}}
-.st{display:flex;gap:14px;align-items:center;background:#fff;border-radius:18px;padding:12px;border:3px solid var(--k);box-shadow:0 5px 0 var(--k)}
-.st img{width:92px;border-radius:8px;border:1px solid #e5e7eb;flex:none}
-.st .num{font-family:Fredoka;font-size:15px;font-weight:700;color:#fff;background:var(--k);border-radius:99px;padding:2px 10px;display:inline-block}
-.st h3{font-size:22px;margin:4px 0 2px}.st p{font-size:15px;color:var(--mut)}
-/* gallery */
-.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 18px 18px;margin:0 -18px}
-.gal figure{flex:0 0 72%;max-width:330px;scroll-snap-align:center;background:#fff;border-radius:12px;padding:8px;box-shadow:0 8px 22px rgba(0,0,0,.25)}
-.gal figcaption{font-weight:800;font-size:14px;text-align:center;padding-top:6px;color:var(--ink)}
-.swipe{text-align:center;font-weight:800;color:var(--y);margin-top:4px}
-/* why */
-.why{display:grid;gap:14px}
-@media(min-width:760px){.why{grid-template-columns:repeat(3,1fr)}}
-.card{background:#fff;border-radius:18px;padding:20px;box-shadow:0 4px 0 rgba(0,0,0,.06)}
-.card .e{font-size:38px}.card h3{font-size:21px;margin:6px 0}.card p{color:var(--mut);font-size:16px}
-/* bonus */
-.bon{display:grid;gap:14px}
-@media(min-width:760px){.bon{grid-template-columns:repeat(2,1fr)}}
-.bn{display:flex;gap:14px;align-items:center;background:#fff;border:3px dashed var(--o);border-radius:18px;padding:12px;position:relative}
-.bn img{width:96px;border-radius:8px;border:1px solid #eee;flex:none}
-.bn .tag{position:absolute;top:-12px;right:12px;background:var(--o);color:#fff;font-weight:800;font-size:12px;border-radius:99px;padding:2px 10px}
-.bn h3{font-size:20px}.bn p{font-size:15px;color:var(--mut)}
-/* stack box */
-.box{background:#fff;border:4px solid var(--ink);border-radius:24px;padding:24px 20px;max-width:620px;margin:0 auto;box-shadow:0 10px 0 var(--ink)}
-.box ul{list-style:none;margin:6px 0 16px}
-.box li{padding:9px 0;border-bottom:1px dashed #d6dbe1;font-weight:700;display:flex;gap:10px}
-.box li:before{content:"✅"}
-.box .big{text-align:center;font-family:Fredoka;font-size:20px;color:var(--mut)}
-.box .big b{display:block;font-size:56px;color:var(--g);line-height:1.05}
-.box .per{text-align:center;background:#FFF3D1;border-radius:12px;padding:8px;font-weight:800;margin:12px 0 18px}
-.box .cta{margin:0 auto}
-.pay{text-align:center;font-size:14px;color:var(--mut);margin-top:14px;font-weight:700}
-/* how */
-.how{display:grid;gap:14px;counter-reset:s}
-@media(min-width:760px){.how{grid-template-columns:repeat(3,1fr)}}
-.how div{background:#fff;border-radius:18px;padding:18px;text-align:center}
-.how .e{font-size:40px}.how h3{font-size:20px;margin:6px 0}.how p{color:var(--mut);font-size:15px}
-/* guarantee */
-.gar{display:flex;gap:18px;align-items:center;max-width:720px;margin:0 auto;background:#fff;border-radius:22px;padding:22px;border:3px solid var(--g)}
-.seal{flex:none;width:110px;height:110px;border-radius:50%;background:var(--g);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Fredoka;font-weight:700;border:5px double #fff;box-shadow:0 0 0 4px var(--g)}
-.seal b{font-size:42px;line-height:1}.seal small{font-size:13px}
-.gar h3{font-size:24px;margin-bottom:6px}.gar p{color:var(--mut)}
-/* faq */
-details{background:#fff;border-radius:14px;padding:14px 18px;margin:0 auto 10px;max-width:760px;box-shadow:0 3px 0 rgba(0,0,0,.05)}
-summary{font-weight:800;cursor:pointer;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:10px}
-summary:after{content:"+";font-family:Fredoka;font-size:24px;line-height:1;color:var(--b)}
-details[open] summary:after{content:"–"}
-details p{color:var(--mut);margin-top:8px}
-footer{text-align:center;font-size:13px;color:var(--mut);padding:30px 18px 20px}
-/* sticky */
-.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12);padding:10px 14px;display:flex;align-items:center;gap:12px;justify-content:center;transform:translateY(110%);transition:transform .25s;z-index:50}
-.sticky.on{transform:none}
-.sticky .pp{font-family:Fredoka;font-weight:700;line-height:1.1}.sticky .pp b{color:var(--g);font-size:24px;display:block}
-.sticky .cta{font-size:18px;padding:12px 18px;box-shadow:0 5px 0 #0f7a36;animation:none;flex:1;max-width:360px}
-@media(max-width:600px){.hero{padding:20px 0 26px}.hero h1{font-size:clamp(32px,8vw,42px)}.hero p.sub{font-size:17px}.hero .chips{gap:6px;margin:9px 0 0}.hero .chips span{font-size:12px;padding:5px 8px}.hero .price{margin:10px 0 10px}.hero .price .v{font-size:40px}.hero .trust{gap:8px;font-size:12px}.hero .stack{height:clamp(250px,85vw,420px)}.hero .sticker{width:108px;height:108px;bottom:10px}.hero .sticker b{font-size:34px}.hero .sticker small{font-size:13px}}
-@media(prefers-reduced-motion:reduce){.cta{animation:none}}
+:root{--ink:#202b3b;--muted:#536173;--cream:#fffaf0;--yellow:#ffd45b;--green:#087b5a;--pink:#e94370;--blue:#2877df;--line:#e8ded0}
+*{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.12;font-weight:600}img{display:block;max-width:100%;height:auto}a{color:inherit}button,a{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2877df;outline-offset:4px}
+.wrap{width:min(1080px,100% - 36px);margin-inline:auto}.top{background:var(--ink);color:white;text-align:center;padding:8px 16px;font-size:13px;font-weight:800}.hero{padding:40px 0 42px;background:radial-gradient(ellipse at 75% 0%,#ffe5a1 0%,#fff4d5 48%,var(--cream) 100%)}.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:36px;align-items:center}.eyebrow{font-size:13px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#775213}.hero h1{font-size:clamp(38px,5.6vw,62px);letter-spacing:-.025em;margin:12px 0 14px}.accent{color:var(--green)}.intro{font-size:19px;color:var(--muted);max-width:590px}.checks{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.checks span{font-size:14px;font-weight:800;background:white;padding:6px 10px;border:1px solid #ead8aa;border-radius:7px}.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:440px;text-align:center;min-height:54px;border-radius:13px;padding:13px 18px;background:var(--green);color:#fff;text-decoration:none;font-size:19px;font-weight:900;box-shadow:0 4px 0 #065a43;transition:transform .15s,background .15s}.btn:hover{background:#096c51;transform:translateY(-1px)}.note{font-size:13px;color:var(--muted);margin-top:10px;font-weight:700}.product-stack{position:relative;display:grid;place-items:center;padding:16px 0 12px;isolation:isolate}.product-stack .cover{width:60%;max-width:290px;z-index:2;border-radius:8px;box-shadow:0 14px 28px #27334635}.product-stack .sample{position:absolute;width:48%;border-radius:6px;box-shadow:0 8px 20px #27334630;top:17%;z-index:1}.product-stack .left{left:1%;transform:rotate(-10deg)}.product-stack .right{right:1%;transform:rotate(10deg)}.product-caption{text-align:center;font-size:14px;font-weight:800;margin-top:12px;color:var(--muted)}.bonus-bubble{position:absolute;right:0;bottom:0;z-index:3;background:var(--pink);color:white;border:4px solid white;border-radius:50%;width:106px;height:106px;display:grid;align-content:center;text-align:center;font-weight:900;line-height:1.05;box-shadow:0 5px 18px #a9275030;transform:rotate(7deg)}.bonus-bubble b{font-family:Fredoka;font-size:34px}
+section{padding:48px 0}section h2{font-size:clamp(29px,4vw,44px);letter-spacing:-.015em;max-width:780px}.section-head{text-align:center;margin:0 auto 26px;max-width:760px}.section-head h2{margin-inline:auto}.section-head p{color:var(--muted);margin-top:10px;font-size:17px}.white{background:white}.dark{background:var(--ink);color:white}.dark .section-head p{color:#d0dbe7}.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.sample-card{background:white;color:var(--ink);border-radius:12px;padding:9px;overflow:hidden;box-shadow:0 3px 10px #0002}.sample-card button{cursor:zoom-in;background:none;border:0;padding:0;width:100%;display:block}.sample-card img{width:100%;aspect-ratio:8.5/11;object-fit:contain;background:#fafafa;border:1px solid #e7ebef;border-radius:5px}.sample-card figcaption{padding:9px 4px 5px;font-weight:800;text-align:center;font-size:14px}.sample-hint{text-align:center;margin-top:14px;font-size:14px;color:#d0dbe7}.center{display:flex;justify-content:center;margin-top:26px}.dark .btn{background:var(--yellow);color:var(--ink);box-shadow:0 4px 0 #b28b28}.stages{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stage{border:1px solid var(--line);border-top:4px solid var(--k);border-radius:12px;padding:16px;background:white;min-height:146px}.stage small{font-weight:900;color:var(--muted);font-size:12px}.stage h3{font-size:21px;margin:7px 0}.stage p{font-size:15px;color:var(--muted)}.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}.benefit{border-radius:12px;background:#f1f8f5;padding:18px}.benefit h3{font-size:21px}.benefit p{font-size:15px;margin-top:7px;color:var(--muted)}.bonuses{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.bonus{border:1px solid var(--line);border-radius:12px;background:white;overflow:hidden;padding:10px}.bonus img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff9ee;border-radius:7px}.bonus h3{font-size:18px;margin:10px 0 5px}.bonus p{font-size:14px;color:var(--muted)}.offer{background:#eef7f1}.offer-card{max-width:760px;margin:0 auto;border:2px solid #b6d9ca;background:white;border-radius:22px;padding:26px;box-shadow:0 6px 20px #173c2820}.offer-top{display:grid;grid-template-columns:125px 1fr;gap:20px;align-items:center;padding-bottom:20px;border-bottom:1px solid #d9e7df}.offer-top img{border-radius:7px;box-shadow:0 4px 15px #0002}.offer-top h3{font-size:28px}.offer-top p{color:var(--muted);margin-top:7px}.offer-card ul{list-style:none;padding:0;margin:18px 0;display:grid;gap:8px}.offer-card li{display:flex;gap:9px;font-weight:700}.offer-card li:before{content:'✓';color:var(--green);font-weight:900}.price{text-align:center;margin:20px 0 14px}.price b{font-family:Fredoka;font-size:50px;color:var(--green);display:block;line-height:1.1}.price span{font-weight:800;color:var(--muted);font-size:15px}.offer-card .btn{margin:auto}.trust{text-align:center;color:var(--muted);font-size:13px;margin-top:14px}.guarantee{border:1px solid #badbca;border-radius:14px;background:#f5fbf7;margin-top:20px;padding:14px 18px;display:flex;gap:13px;align-items:center}.guarantee strong{color:var(--green);font-weight:900}.shield{font-size:30px;flex:none}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{padding:21px;background:white;border:1px solid var(--line);border-radius:13px}.step b{font-size:14px;color:var(--green);font-weight:900}.step h3{margin:8px 0;font-size:22px}.step p{color:var(--muted);font-size:15px}.faq{max-width:760px;margin:auto}details{background:white;border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:14px 17px}summary{cursor:pointer;font-weight:900;list-style:none;display:flex;justify-content:space-between;gap:15px}summary:after{content:'+';font-size:20px;color:var(--green)}details[open] summary:after{content:'−'}details p{color:var(--muted);margin-top:8px}footer{text-align:center;padding:28px 18px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}dialog{border:0;padding:10px;max-width:min(92vw,590px);max-height:94vh;border-radius:12px;background:white;box-shadow:0 10px 40px #0005}dialog::backdrop{background:#172332cc}dialog img{max-height:83vh;max-width:100%;object-fit:contain;margin:auto}dialog button{display:block;margin:0 0 8px auto;background:var(--ink);color:white;border:0;border-radius:7px;padding:7px 12px;font-weight:800;cursor:pointer}.sticky{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:12px;background:white;box-shadow:0 -4px 15px #0002;padding:10px 18px;z-index:10;transform:translateY(110%);transition:transform .2s}.sticky.show{transform:none}.sticky b{font-family:Fredoka;color:var(--green);font-size:25px}.sticky .btn{width:auto;flex:1;max-width:360px;min-height:45px;font-size:16px;padding:9px 14px}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr;gap:20px}.hero{padding:24px 0 29px}.hero h1{font-size:clamp(35px,9vw,48px)}.intro{font-size:17px}.product-stack{max-width:390px;margin:auto;padding-top:0}.product-stack .cover{max-width:220px}.product-stack .sample{top:12%}.bonus-bubble{width:85px;height:85px;font-size:12px}.bonus-bubble b{font-size:28px}.samples{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sample-card{padding:6px}.sample-card figcaption{font-size:12px}.stages{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stage{padding:12px;min-height:0}.stage h3{font-size:19px}.stage p{font-size:14px}.benefits,.steps{grid-template-columns:1fr}.bonuses{grid-template-columns:repeat(2,minmax(0,1fr))}.bonus:last-child{grid-column:1/-1;display:grid;grid-template-columns:100px 1fr;gap:12px;align-items:center}.bonus:last-child img{grid-row:span 2}.bonus:last-child p{align-self:start}.offer-card{padding:17px}.offer-top{grid-template-columns:95px 1fr;gap:12px}.offer-top h3{font-size:24px}.offer-top p{font-size:15px}section{padding:34px 0}.section-head{margin-bottom:20px}.btn{max-width:100%;font-size:17px}.sticky b{font-size:22px}body{padding-bottom:75px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}} 
+.demo-media{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:24px;align-items:center;max-width:700px;margin:28px auto 0;padding:16px;background:#2d3d50;border-radius:15px}.demo-media video{width:100%;height:auto;max-height:480px;border-radius:10px;background:#192533;object-fit:contain}.demo-media h3{font-size:25px;margin-bottom:8px}.demo-media p{color:#d0dbe7;font-size:16px}.demo-media small{display:block;color:#c0ceda;margin-top:10px}@media(max-width:580px){.demo-media{grid-template-columns:1fr;gap:12px}.demo-media video{max-width:260px;margin:auto}.demo-media>div{text-align:center}.demo-media h3{font-size:22px}}
 </style>
 <!-- Microsoft Clarity -->
 <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
+    if (!IS_PREVIEW) (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
         t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zwoimgvy7e");
 </script>
-</head>
-<body>
-
-<div class="top">📥 Descarga inmediata · 🖨️ Imprime las veces que quieras · <b>+5 BONOS</b> de regalo</div>
-
-<header class="hero">
- <div class="w">
-  <div>
-   <span class="kick">✏️ Cuadernillo de lectoescritura · 4 a 7 años</span>
-   <h1>Sus primeros pasos para <span class="u">leer y escribir</span>, ¡jugando!</h1>
-   <p class="sub"><strong>187 actividades + 5 bonos de regalo.</strong> Acompaña a tu peque con ejercicios paso a paso, listos para imprimir, del primer trazo a sus primeras lecturas. Para preescolar y 1º de primaria.</p>
-   <div class="chips"><span>15 min de práctica al día</span><span>8 etapas de aprendizaje</span><span>Sin pantallas</span></div>
-   <div class="price"><span class="v">$79 MXN</span><span class="t">pago único · PDF para imprimir</span></div>
-   <a class="cta" href="https://pay.hotmart.com/N109034075O?checkoutMode=10">¡QUIERO LAS 187 ACTIVIDADES!<small>Descarga inmediata al confirmar tu pago</small></a>
-   <div class="trust"><span>🔒 Pago seguro por Hotmart</span><span>💳 Tarjeta o Mercado Pago</span><span>🛡️ Garantía de 7 días</span></div>
-  </div>
-  <div class="stack">
-   <img class="a" src="img/silabasM.webp" alt="Página de sílabas">
-   <img class="b" src="img/cuenta.webp" alt="Página de contar sílabas">
-   <img class="c" src="img/cover.webp" alt="Portada del cuadernillo Leo y Escribo">
-   <div class="sticker"><b>+5</b><small>BONOS<br>GRATIS</small></div>
-  </div>
- </div>
-</header>
-
-<section class="white">
- <div class="w">
-  <h2 class="h2">Un camino <span class="hl">completo</span>, en orden, listo para imprimir</h2>
-  <p class="lead">Nada de buscar hojas sueltas en internet. Cada etapa prepara la siguiente, para que tu peque avance con seguridad.</p>
-  <div class="stages">
-   <div class="st" style="--k:#FF8A3D"><img src="img/trazos.webp" alt=""><div><span class="num">Etapa 1 · 12 hojas</span><h3>Trazos</h3><p>Líneas, curvas y zigzag para soltar la mano antes de escribir.</p></div></div>
-   <div class="st" style="--k:#EF476F"><img src="img/vocal.webp" alt=""><div><span class="num">Etapa 2 · 10 hojas</span><h3>Las vocales</h3><p>A, E, I, O, U: repasar, reconocer y escribir en mayúscula y minúscula.</p></div></div>
-   <div class="st" style="--k:#3A86FF"><img src="img/letraA.webp" alt=""><div><span class="num">Etapa 3 · 27 hojas</span><h3>Abecedario de la A a la Z</h3><p>Una hoja por letra, con dibujo, trazo y palabra clave. ¡Incluye la Ñ!</p></div></div>
-   <div class="st" style="--k:#06A77D"><img src="img/silabasM.webp" alt=""><div><span class="num">Etapa 4 · 24 hojas</span><h3>Sílabas</h3><p>ma-me-mi-mo-mu… las 24 familias, incluidas CH, LL, RR, QUE-QUI y GUE-GUI.</p></div></div>
-   <div class="st" style="--k:#8B5CF6"><img src="img/completa.webp" alt=""><div><span class="num">Etapa 5 · 63 hojas</span><h3>Palabras</h3><p>Une, encierra, completa, ordena sílabas y cuenta palmadas.</p></div></div>
-   <div class="st" style="--k:#F4A300"><img src="img/frases.webp" alt=""><div><span class="num">Etapa 6 · 10 hojas</span><h3>Frases</h3><p>Sus primeras oraciones completas, con dibujos que ayudan a leer.</p></div></div>
-   <div class="st" style="--k:#0FA3B1"><img src="img/lectura.webp" alt=""><div><span class="num">Etapa 7 · 20 hojas</span><h3>Comprensión lectora</h3><p>20 lecturas cortas con 3 preguntas cada una.</p></div></div>
-   <div class="st" style="--k:#E4572E"><img src="img/sopa.webp" alt=""><div><span class="num">Etapa 8 · 21 hojas</span><h3>Escribo solito</h3><p>Sopas de letras, escribir el nombre del dibujo y “Mi nombre”.</p></div></div>
-  </div>
-  <div style="margin-top:30px;display:flex;justify-content:center"><a class="cta" href="https://pay.hotmart.com/N109034075O?checkoutMode=10">SÍ, QUIERO LAS 187 ACTIVIDADES 👉<small>$79 MXN · pago único</small></a></div>
- </div>
-</section>
-
-<section class="dark">
- <div class="w">
-  <h2 class="h2">👀 Míralo <span style="color:var(--y)">por dentro</span></h2>
-  <p class="lead">Estas son hojas reales del cuadernillo. Letras grandes, dibujos a color e instrucciones claras para papás y maestras.</p>
-  <div class="gal">
-   <figure><img loading="lazy" src="img/vocal.webp" alt=""><figcaption>Vocales con trazo guiado</figcaption></figure>
-   <figure><img loading="lazy" src="img/letraA.webp" alt=""><figcaption>Una hoja por letra</figcaption></figure>
-   <figure><img loading="lazy" src="img/silabasM.webp" alt=""><figcaption>Familias de sílabas</figcaption></figure>
-   <figure><img loading="lazy" src="img/une.webp" alt=""><figcaption>Une la palabra con su dibujo</figcaption></figure>
-   <figure><img loading="lazy" src="img/completa.webp" alt=""><figcaption>Completa la palabra</figcaption></figure>
-   <figure><img loading="lazy" src="img/ordena.webp" alt=""><figcaption>Ordena las sílabas</figcaption></figure>
-   <figure><img loading="lazy" src="img/cuenta.webp" alt=""><figcaption>¿Cuántas sílabas?</figcaption></figure>
-   <figure><img loading="lazy" src="img/frases.webp" alt=""><figcaption>Primeras frases</figcaption></figure>
-   <figure><img loading="lazy" src="img/lectura.webp" alt=""><figcaption>Lecturas con preguntas</figcaption></figure>
-   <figure><img loading="lazy" src="img/sopa.webp" alt=""><figcaption>Sopa de letras</figcaption></figure>
-  </div>
-  <p class="swipe">desliza 👉</p>
- </div>
-</section>
-
-<section>
- <div class="w">
-  <h2 class="h2">Aprender en casa puede ser más sencillo</h2>
-  <p class="lead">Material organizado para practicar en sesiones cortas, con papel y lápiz.</p>
-  <div class="why">
-   <div class="card"><div class="e">⏱️</div><h3>15 minutos al día</h3><p>Hojas pensadas para sesiones cortas y para practicar a su propio ritmo.</p></div>
-   <div class="card"><div class="e">🪜</div><h3>De lo fácil a lo difícil</h3><p>Primero la mano, luego las letras, luego las sílabas, y al final frases y lecturas.</p></div>
-   <div class="card"><div class="e">📵</div><h3>Cero pantallas</h3><p>Papel, lápiz y colores. Se imprime en casa o en cualquier papelería.</p></div>
-   <div class="card"><div class="e">🎨</div><h3>Le dan ganas de hacerlo</h3><p>Dibujos a color, juegos y retos en cada página. Se siente como jugar.</p></div>
-   <div class="card"><div class="e">🍎</div><h3>Ideal para maestras</h3><p>Imprime para tu grupo las veces que necesites. Listo para tus planeaciones.</p></div>
-   <div class="card"><div class="e">♻️</div><h3>Reimprime sin límite</h3><p>¿Se equivocó o tienes otro peque? Vuelve a imprimir la hoja y listo.</p></div>
-  </div>
- </div>
-</section>
-
-<section class="white">
- <div class="w">
-  <h2 class="h2">🎁 Y además te llevas <span class="hl">5 BONOS</span> de regalo</h2>
-  <p class="lead">Incluidos en tu compra de hoy, sin costo extra.</p>
-  <div class="bon">
-   <div class="bn"><span class="tag">BONO 1</span><img src="img/b_plan.webp" alt=""><div><h3>Plan de 30 días</h3><p>Qué hojas hacer cada día. Solo imprimes y sigues el plan.</p></div></div>
-   <div class="bn"><span class="tag">BONO 2</span><img src="img/b_tablero.webp" alt=""><div><h3>Tablero de estrellas</h3><p>Para motivar: una estrella por cada día de práctica.</p></div></div>
-   <div class="bn"><span class="tag">BONO 3</span><img src="img/b_diploma.webp" alt=""><div><h3>3 diplomas para imprimir</h3><p>Vocales, abecedario y “¡Ya sé leer!”. Para celebrar cada logro.</p></div></div>
-   <div class="bn"><span class="tag">BONO 4</span><img src="img/b_mural.webp" alt=""><div><h3>Abecedario mural</h3><p>Las 27 letras en tamaño grande para pegar en la pared o el salón.</p></div></div>
-   <div class="bn"><span class="tag">BONO 5</span><img src="img/b_flash.webp" alt=""><div><h3>Tarjetas de sílabas</h3><p>Para recortar y jugar a formar palabras.</p></div></div>
-  </div>
- </div>
-</section>
-
-<section id="oferta">
- <div class="w">
-  <h2 class="h2">Todo esto es tuyo hoy</h2>
-  <p class="lead">Un solo pago. Sin mensualidades. Descargas y empiezas hoy mismo.</p>
-  <div class="box">
-   <ul>
-    <li>Cuadernillo “Leo y Escribo” con 187 actividades (191 páginas)</li>
-    <li>8 etapas en orden: trazos → vocales → abecedario → sílabas → palabras → frases → lecturas → escritura</li>
-    <li>Bono 1: Plan de 30 días</li>
-    <li>Bono 2: Tablero de estrellas</li>
-    <li>Bono 3: 3 diplomas para imprimir</li>
-    <li>Bono 4: Abecedario mural (27 letras)</li>
-    <li>Bono 5: Tarjetas de sílabas para recortar</li>
-    <li>Impresión ilimitada para tu casa o tu salón</li>
-   </ul>
-   <div class="big">Todo por solo<b>$79 MXN</b></div>
-   <div class="per">💡 Son menos de <b>43 centavos por actividad</b></div>
-   <a class="cta" href="https://pay.hotmart.com/N109034075O?checkoutMode=10">¡SÍ, LO QUIERO AHORA! 👉<small>Acceso inmediato a tu correo</small></a>
-   <p class="pay">💳 Tarjeta de crédito o débito · Mercado Pago · PayPal · 🔒 Compra 100% segura</p>
-  </div>
- </div>
-</section>
-
-<section class="white">
- <div class="w">
-  <h2 class="h2">Así de fácil</h2>
-  <div class="how" style="margin-top:20px">
-   <div><div class="e">🛒</div><h3>1. Haz tu pedido</h3><p>Con tarjeta, Mercado Pago o PayPal.</p></div>
-   <div><div class="e">📩</div><h3>2. Revisa tu correo</h3><p>Te llega el acceso para descargar los PDF.</p></div>
-   <div><div class="e">🖨️</div><h3>3. Imprime y a jugar</h3><p>Tamaño carta. En casa o en la papelería.</p></div>
-  </div>
- </div>
-</section>
-
-<section>
- <div class="w">
-  <div class="gar">
-   <div class="seal"><b>7</b><small>DÍAS</small></div>
-   <div><h3>Garantía total de 7 días</h3><p>Descárgalo, revísalo e imprime. Si no te gusta, pides el reembolso dentro de 7 días y Hotmart te devuelve el 100% de tu dinero. Sin preguntas.</p></div>
-  </div>
- </div>
-</section>
-
-<section class="white">
- <div class="w">
-  <h2 class="h2">Preguntas frecuentes</h2>
-  <div style="margin-top:20px">
-   <details><summary>¿Es un libro físico?</summary><p>No. Es un material digital en PDF. Lo descargas y lo imprimes las veces que quieras; no se envía nada por paquetería.</p></details>
-   <details><summary>¿Para qué edad es?</summary><p>Está pensado para niños de 4 a 7 años, de preescolar y 1º de primaria. Empieza por la etapa que vaya con su nivel.</p></details>
-   <details><summary>¿Cómo lo recibo?</summary><p>Al confirmarse el pago, Hotmart te envía un correo con el acceso para descargar el cuadernillo y los bonos. Con tarjeta es inmediato.</p></details>
-   <details><summary>¿Lo puedo usar con mi grupo?</summary><p>Sí. La licencia es para uso personal y en tu salón de clases: imprime para tus alumnos las veces que necesites. Solo está prohibida la reventa o distribución del archivo.</p></details>
-   <details><summary>¿Qué tamaño de hoja usa?</summary><p>Tamaño carta, el más común en México. Se imprime bien en blanco y negro, pero a color queda más bonito.</p></details>
-   <details><summary>¿Y si no me gusta?</summary><p>Tienes 7 días de garantía. Pides el reembolso desde Hotmart y te devuelven el 100%.</p></details>
-   <details><summary>¿Sustituye a la escuela?</summary><p>No. Es material de apoyo para practicar en casa o reforzar en el salón, y complementa lo que ve con su maestra.</p></details>
-  </div>
-  <div style="margin-top:30px;display:flex;justify-content:center"><a class="cta" href="https://pay.hotmart.com/N109034075O?checkoutMode=10">QUIERO EMPEZAR HOY 👉<small>$79 MXN · +5 bonos</small></a></div>
- </div>
-</section>
-
-<footer>
- Leo y Escribo © 2026 · Joanir Rodrigo Klodzinski<br>
- Producto digital vendido y entregado por Hotmart.<br>
- Este sitio no forma parte del sitio web de Facebook ni de Meta Platforms, Inc.
-</footer>
-
-<div class="sticky" id="sticky">
- <div class="pp">187 actividades<br><b>$79 MXN</b></div>
- <a class="cta" href="https://pay.hotmart.com/N109034075O?checkoutMode=10">¡LO QUIERO! 👉</a>
-</div>
-
+</head><body>
+<div class="top">Leo y Escribo · Preescolar y 1.º de primaria</div>
+<header class="hero"><div class="wrap hero-grid">
+<div><p class="eyebrow">Para practicar en casa o en el salón · 4 a 7 años</p>
+<h1>De los primeros trazos a sus primeras palabras, <span class="accent">paso a paso.</span></h1>
+<p class="intro">Deja de buscar actividades sueltas. Ten un camino completo para acompañar a tu peque a leer y escribir, con <strong>187 actividades listas para usar y 5 bonos incluidos.</strong></p>
+<div class="checks"><span>✓ 8 etapas organizadas</span><span>✓ Papel y lápiz</span><span>✓ Imprime cuando quieras</span></div>
+<a class="btn" href="#muestras">Ver las actividades por dentro <span aria-hidden="true">↓</span></a>
+<p class="note">Pago único de $79 MXN · Material digital para imprimir</p></div>
+<div><div class="product-stack"><img class="sample left" src="img/silabasM.webp" alt="Ejercicio real de sílabas"><img class="sample right" src="img/cuenta.webp" alt="Ejercicio real de contar sílabas"><img class="cover" src="img/cover.webp" alt="Portada original de Leo y Escribo"><div class="bonus-bubble"><b>+5</b> BONOS<br>INCLUIDOS</div></div><p class="product-caption">Un cuadernillo completo, no hojas sueltas.</p></div>
+</div></header>
+<section class="dark" id="muestras"><div class="wrap"><div class="section-head"><h2>Así son las actividades que recibes</h2><p>Hojas reales del material. Explora los ejemplos antes de decidir: son ejercicios listos para imprimir.</p></div>
+<div class="samples">
+<figure class="sample-card"><button type="button" data-zoom="img/trazos.webp" aria-label="Ampliar: Primeros trazos"><img src="img/trazos.webp" alt="Primeros trazos" loading="lazy"></button><figcaption>Primeros trazos</figcaption></figure>
+<figure class="sample-card"><button type="button" data-zoom="img/vocal.webp" aria-label="Ampliar: Vocales y escritura guiada"><img src="img/vocal.webp" alt="Vocales y escritura guiada" loading="lazy"></button><figcaption>Vocales y escritura guiada</figcaption></figure>
+<figure class="sample-card"><button type="button" data-zoom="img/letraA.webp" aria-label="Ampliar: Abecedario con dibujos"><img src="img/letraA.webp" alt="Abecedario con dibujos" loading="lazy"></button><figcaption>Abecedario con dibujos</figcaption></figure>
+<figure class="sample-card"><button type="button" data-zoom="img/silabasM.webp" aria-label="Ampliar: Familias de sílabas"><img src="img/silabasM.webp" alt="Familias de sílabas" loading="lazy"></button><figcaption>Familias de sílabas</figcaption></figure>
+<figure class="sample-card"><button type="button" data-zoom="img/completa.webp" aria-label="Ampliar: Completa las palabras"><img src="img/completa.webp" alt="Completa las palabras" loading="lazy"></button><figcaption>Completa las palabras</figcaption></figure>
+<figure class="sample-card"><button type="button" data-zoom="img/lectura.webp" aria-label="Ampliar: Lecturas con preguntas"><img src="img/lectura.webp" alt="Lecturas con preguntas" loading="lazy"></button><figcaption>Lecturas con preguntas</figcaption></figure>
+</div><p class="sample-hint">Toca una hoja para verla en grande.</p><div class="demo-media"><video controls playsinline preload="none" width="720" height="1280" poster="img/cover.webp" aria-label="Demostración de Leo y Escribo"><source src="demo.mp4" type="video/mp4">Tu navegador no puede reproducir el video.</video><div><h3>Así funciona Leo y Escribo</h3><p>Conoce el cuadernillo, sus actividades y los cinco bonos en una demostración de 23 segundos.</p><small>Reproduce el video cuando quieras. No se activa automáticamente.</small></div></div><div class="center"><a class="btn" href="#contenido">Ver todo lo que incluye ↓</a></div></div></section>
+<section class="white" id="contenido"><div class="wrap"><div class="section-head"><h2>Un camino de aprendizaje ya organizado</h2><p>Empieza por el nivel que tu peque necesite. Sin tener que preparar actividades desde cero.</p></div>
+<div class="stages">
+<div class="stage" style="--k:#ff8a3d"><small>12 hojas</small><h3>Trazos</h3><p>Líneas y curvas para practicar los movimientos de la mano.</p></div>
+<div class="stage" style="--k:#ef476f"><small>10 hojas</small><h3>Vocales</h3><p>Reconocer, repasar y escribir A, E, I, O, U.</p></div>
+<div class="stage" style="--k:#3a86ff"><small>27 hojas</small><h3>Abecedario</h3><p>Una hoja por letra, con dibujos. Incluye la Ñ.</p></div>
+<div class="stage" style="--k:#06a77d"><small>24 hojas</small><h3>Sílabas</h3><p>Familias de sílabas para leer y formar palabras.</p></div>
+<div class="stage" style="--k:#8b5cf6"><small>63 hojas</small><h3>Palabras</h3><p>Unir, completar, ordenar y contar sílabas.</p></div>
+<div class="stage" style="--k:#e7a51c"><small>10 hojas</small><h3>Frases</h3><p>Primeras oraciones con apoyo de dibujos.</p></div>
+<div class="stage" style="--k:#0fa3b1"><small>20 hojas</small><h3>Lecturas</h3><p>Textos breves con preguntas de comprensión.</p></div>
+<div class="stage" style="--k:#e4572e"><small>21 hojas</small><h3>Escritura</h3><p>Sopas de letras, nombres y escritura independiente.</p></div>
+</div><div class="benefits"><div class="benefit"><h3>Menos preparación</h3><p>Elige una hoja, imprime y empieza. Ideal para aprovechar una tarde o preparar una clase.</p></div><div class="benefit"><h3>A su ritmo</h3><p>Practica en sesiones cortas, repite los ejercicios y pasa al siguiente nivel cuando esté listo.</p></div><div class="benefit"><h3>Sin pantallas</h3><p>Un momento de aprendizaje compartido con lápices, colores y papel.</p></div></div></div></section>
+<section><div class="wrap"><div class="section-head"><h2>5 herramientas más, sin costo adicional</h2><p>Todo esto forma parte de tu compra, no son complementos de pago.</p></div><div class="bonuses">
+<article class="bonus"><img src="img/b_plan.webp" alt="Plan de 30 días" loading="lazy"><h3>Plan de 30 días</h3><p>Una guía para saber qué practicar cada día.</p></article>
+<article class="bonus"><img src="img/b_tablero.webp" alt="Tablero de estrellas" loading="lazy"><h3>Tablero de estrellas</h3><p>Celebra la constancia.</p></article>
+<article class="bonus"><img src="img/b_diploma.webp" alt="3 diplomas" loading="lazy"><h3>3 diplomas</h3><p>Reconoce cada avance.</p></article>
+<article class="bonus"><img src="img/b_mural.webp" alt="Abecedario mural" loading="lazy"><h3>Abecedario mural</h3><p>27 letras para tener a la vista.</p></article>
+<article class="bonus"><img src="img/b_flash.webp" alt="Tarjetas de sílabas" loading="lazy"><h3>Tarjetas de sílabas</h3><p>Recorta y juega a formar palabras.</p></article>
+</div></div></section>
+<section class="offer" id="oferta"><div class="wrap"><div class="section-head"><h2>Todo lo que necesitas para empezar</h2><p>Un solo pago, sin mensualidades.</p></div><div class="offer-card">
+<div class="offer-top"><img src="img/cover.webp" alt="Leo y Escribo"><div><h3>Leo y Escribo</h3><p>Material de apoyo para practicar lectoescritura en casa o en el salón.</p></div></div>
+<ul><li>187 actividades (191 páginas del cuadernillo)</li><li>8 etapas: de los trazos a la escritura y comprensión lectora</li><li>5 bonos: plan, tablero, diplomas, mural y tarjetas</li><li>Acceso digital después de confirmar tu pago</li><li>Imprime las veces que necesites para tu casa o salón</li></ul>
+<div class="price"><b>$79 MXN</b><span>Pago único · La oferta incluye los 5 bonos</span></div><a class="btn checkout" href="https://pay.hotmart.com/N109034075O?checkoutMode=10">¡Quiero empezar con Leo y Escribo!</a>
+<p class="trust">Pago por Hotmart · Tarjeta, Mercado Pago o PayPal, según disponibilidad</p>
+<div class="guarantee"><div class="shield" aria-hidden="true">🛡️</div><div><strong>Garantía de 7 días</strong><br><small>Revisa el material con calma. Si no te convence, puedes solicitar un reembolso en Hotmart dentro del plazo de garantía.</small></div></div>
+</div></div></section>
+<section><div class="wrap"><div class="section-head"><h2>Hoy puedes empezar en casa</h2></div><div class="steps"><div class="step"><b>Paso 1</b><h3>Haz tu pedido</h3><p>Completa el pago en Hotmart.</p></div><div class="step"><b>Paso 2</b><h3>Recibe el acceso</h3><p>Al aprobarse tu pago, recibe por correo el acceso a los archivos.</p></div><div class="step"><b>Paso 3</b><h3>Imprime y practica</h3><p>Imprime las hojas en tamaño carta, a color o en blanco y negro.</p></div></div></div></section>
+<section class="white"><div class="wrap"><div class="section-head"><h2>Preguntas frecuentes</h2></div><div class="faq">
+<details><summary>¿Recibo un libro físico?</summary><p>No. Es material digital en formato PDF para descargar e imprimir. No se envía un libro físico.</p></details>
+<details><summary>¿Para qué edad es?</summary><p>Para niños de 4 a 7 años, de preescolar y primero de primaria. Elige la etapa que mejor corresponda a su nivel.</p></details>
+<details><summary>¿Necesito conocimientos de enseñanza?</summary><p>Las hojas están organizadas y tienen instrucciones. Puedes acompañar a tu peque en casa siguiendo su ritmo.</p></details>
+<details><summary>¿Puedo usarlo con mi grupo?</summary><p>Sí, para uso personal o en tu salón de clases. Puedes imprimir para tus alumnos. No se permite revender ni distribuir los archivos.</p></details>
+<details><summary>¿Qué pasa si no me convence?</summary><p>Puedes solicitar un reembolso en Hotmart dentro de los 7 días de garantía.</p></details>
+<details><summary>¿Sustituye a la escuela?</summary><p>No. Es un material complementario para practicar y reforzar lo aprendido. El progreso depende de cada niño.</p></details>
+</div><div class="center"><a class="btn checkout" href="https://pay.hotmart.com/N109034075O?checkoutMode=10">Obtener las 187 actividades · $79 MXN</a></div></div></section>
+<footer>Leo y Escribo © 2026 · Joanir Rodrigo Klodzinski<br>Producto digital vendido y entregado por Hotmart.<br>Este sitio no forma parte de Facebook ni de Meta Platforms, Inc.</footer>
+<div class="sticky" id="sticky"><b>$79 MXN</b><a class="btn" id="sticky-link" href="#oferta">Ver el paquete completo ↓</a></div>
+<dialog id="zoom"><button type="button" id="zoom-close">Cerrar ✕</button><img id="zoom-img" alt="Hoja de ejemplo ampliada"></dialog>
 <script>
 (function(){
- var st=document.getElementById('sticky'),hero=document.querySelector('.hero'),vc=false;
- window.addEventListener('scroll',function(){
-  var y=window.scrollY,h=hero.offsetHeight;
-  st.classList.toggle('on',y>h*0.8);
-  if(!vc&&y>h&&window.fbq){vc=true;fbq('track','ViewContent',{content_name:'Leo y Escribo',value:79,currency:'MXN'});}
- },{passive:true});
- document.querySelectorAll('a.cta').forEach(function(a){
-  a.addEventListener('click',function(){ if(window.fbq) fbq('track','InitiateCheckout',{content_name:'Leo y Escribo',value:79,currency:'MXN'}); });
- });
+const dlg=document.getElementById('zoom'), img=document.getElementById('zoom-img');
+document.querySelectorAll('[data-zoom]').forEach(b=>b.addEventListener('click',()=>{img.src=b.dataset.zoom;img.alt=b.getAttribute('aria-label');dlg.showModal()}));
+document.getElementById('zoom-close').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+const st=document.getElementById('sticky'), samples=document.getElementById('muestras'), offer=document.getElementById('oferta'); 
+function update(){let y=window.scrollY;st.classList.toggle('show',y>=samples.offsetTop+samples.offsetHeight-100 && (offer.getBoundingClientRect().top>100 || offer.getBoundingClientRect().bottom<100));}
+window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);update();
+if(!IS_PREVIEW && window.fbq){fbq('track','ViewContent',{content_name:'Leo y Escribo',value:79,currency:'MXN'});}
+document.querySelectorAll('.checkout').forEach(a=>{
+ const url=new URL(a.href), qs=new URLSearchParams(location.search);
+ for(const [key,value] of qs){if(/^utm_/i.test(key)||['fbclid','src','sck','ref'].includes(key))url.searchParams.set(key,value);}
+ a.href=url.toString();
+ a.addEventListener('click',()=>{if(!IS_PREVIEW && window.fbq)fbq('track','InitiateCheckout',{content_name:'Leo y Escribo',value:79,currency:'MXN'});});
+});
 })();
-</script>
-</body>
-</html>
+</script></body></html>
